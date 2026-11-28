@@ -1,17 +1,21 @@
 {
- "v": "1.0.3",
+ "v": "1.1.0",
  "modules": [
   {
    "id": "vault",
-   "v": "1.0.2",
+   "bundle": "cards",
+   "v": "1.0.1",
+   "ep": 2,
    "name": "詞庫",
    "desc": "用詞庫密鑰解鎖練習、圖鑑、房間的詞語；也可鎖上詞庫。",
-   "file": "kyaroru-vault-v1.0.2.zip",
-   "size": 9295
+   "file": "kyaroru-vault-v1.0.1.zip",
+   "size": 9406
   },
   {
    "id": "practice",
-   "v": "1.1.0",
+   "bundle": "cards",
+   "v": "1.0.1",
+   "ep": 2,
    "enc": true,
    "parent": "vault",
    "requires": [
@@ -25,12 +29,14 @@
    },
    "name": "練習",
    "desc": "看詞語寫出意思、對答案、溫習、朗讀。",
-   "file": "kyaroru-practice-v1.1.0.zip",
+   "file": "kyaroru-practice-v1.0.1.zip",
    "size": 37403
   },
   {
    "id": "quiz",
-   "v": "1.0.0",
+   "bundle": "cards",
+   "v": "1.0.1",
+   "ep": 2,
    "enc": true,
    "parent": "vault",
    "requires": [
@@ -44,12 +50,14 @@
    },
    "name": "測驗",
    "desc": "選擇題、配對和無盡模式，答錯的詞會優先再出現。",
-   "file": "kyaroru-quiz-v1.0.0.zip",
-   "size": 28674
+   "file": "kyaroru-quiz-v1.0.1.zip",
+   "size": 28717
   },
   {
    "id": "gallery",
-   "v": "1.1.1",
+   "bundle": "cards",
+   "v": "1.0.1",
+   "ep": 2,
    "enc": true,
    "parent": "vault",
    "requires": [
@@ -63,12 +71,36 @@
    },
    "name": "圖鑑",
    "desc": "瀏覽、篩選和搜尋整個詞庫，查看詞卡。",
-   "file": "kyaroru-gallery-v1.1.1.zip",
-   "size": 94941
+   "file": "kyaroru-gallery-v1.0.1.zip",
+   "size": 95666
+  },
+  {
+   "id": "shelf",
+   "bundle": "cards",
+   "v": "1.0.1",
+   "ep": 2,
+   "enc": true,
+   "parent": "vault",
+   "requires": [
+    "vault"
+   ],
+   "page": {
+    "key": "shelf",
+    "label": "書架",
+    "icon": "book",
+    "order": 2.5,
+    "full": true
+   },
+   "name": "書架",
+   "desc": "讀過的書排在書架上：感想、摘錄的詞語和句子，也可以寫感想、新增摘錄，再交給 Notion。",
+   "file": "kyaroru-shelf-v1.0.1.zip",
+   "size": 1603344
   },
   {
    "id": "room",
-   "v": "1.1.1",
+   "bundle": "cards",
+   "v": "1.0.1",
+   "ep": 2,
    "enc": true,
    "parent": "vault",
    "requires": [
@@ -82,12 +114,13 @@
    },
    "name": "房間",
    "desc": "在 3D 場景裏按本意擺放名詞，點物件打開詞卡。",
-   "file": "kyaroru-room-v1.1.1.zip",
+   "file": "kyaroru-room-v1.0.1.zip",
    "size": 86663
   },
   {
    "id": "write",
-   "v": "1.8.2",
+   "v": "1.0.1",
+   "ep": 2,
    "page": {
     "key": "write",
     "label": "寫作",
@@ -97,30 +130,33 @@
    },
    "name": "寫作",
    "desc": "加密的寫作空間：富文本編輯、橫直書、註腳、匯出圖片。",
-   "file": "kyaroru-write-v1.8.2.zip",
+   "file": "kyaroru-write-v1.0.1.zip",
    "size": 1461164
   },
   {
    "id": "mdx",
-   "v": "1.0.0",
+   "v": "1.0.1",
+   "ep": 2,
    "parent": "write",
    "name": "Markdown 編輯器",
    "desc": "在寫作中改用 Markdown 編輯。",
-   "file": "kyaroru-mdx-v1.0.0.zip",
+   "file": "kyaroru-mdx-v1.0.1.zip",
    "size": 921034
   },
   {
    "id": "opencc",
-   "v": "1.0.0",
+   "v": "1.0.1",
+   "ep": 2,
    "parent": "write",
    "name": "繁簡轉換",
    "desc": "一鍵把文章轉成繁體或簡體。",
-   "file": "kyaroru-opencc-v1.0.0.zip",
+   "file": "kyaroru-opencc-v1.0.1.zip",
    "size": 2257898
   },
   {
    "id": "outline",
-   "v": "1.4.1",
+   "v": "1.0.1",
+   "ep": 2,
    "requires": [
     "write"
    ],
@@ -134,8 +170,24 @@
    },
    "name": "大綱",
    "desc": "小說與短篇故事的大綱：人物、場景、事件時序、章節、伏筆、關連圖；與寫作共用密語加密。",
-   "file": "kyaroru-outline-v1.4.1.zip",
+   "file": "kyaroru-outline-v1.0.1.zip",
    "size": 1310863
+  }
+ ],
+ "bundles": [
+  {
+   "id": "cards",
+   "name": "詞卡",
+   "desc": "詞庫、練習、測驗、圖鑑、房間、書架；可逐個啟用。",
+   "file": "kyaroru-cards-bundle-v1.1.0.zip",
+   "modules": [
+    "vault",
+    "practice",
+    "quiz",
+    "gallery",
+    "shelf",
+    "room"
+   ]
   }
  ]
 }
