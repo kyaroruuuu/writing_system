@@ -72,7 +72,7 @@
    "name": "圖鑑",
    "desc": "瀏覽、篩選和搜尋整個詞庫，查看詞卡。",
    "file": "kyaroru-gallery-v1.0.1.zip",
-   "size": 95666
+   "size": 162816
   },
   {
    "id": "shelf",
@@ -94,7 +94,7 @@
    "name": "書架",
    "desc": "讀過的書排在書架上：感想、摘錄的詞語和句子，也可以寫感想、新增摘錄，再交給 Notion。",
    "file": "kyaroru-shelf-v1.0.1.zip",
-   "size": 1603344
+   "size": 4317002
   },
   {
    "id": "room",
