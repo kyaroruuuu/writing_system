@@ -106,6 +106,30 @@
    "size": 407597
   },
   {
+   "id": "sucai",
+   "bundle": "cards",
+   "v": "1.0.1",
+   "ep": 2,
+   "enc": true,
+   "parent": "vault",
+   "requires": [
+    "vault"
+   ],
+   "page": {
+    "key": "sucai",
+    "label": "素材庫",
+    "icon": "sucai",
+    "order": 2.7,
+    "full": true
+   },
+   "name": "素材庫",
+   "desc": "收錄中的合集：BDSM世界觀的第一人稱房間，可釘圖；其他合集陸續加入。",
+   "b": "5b39d5411c13",
+   "gz": true,
+   "file": "kyaroru-sucai-v1.0.1.zip",
+   "size": 150957
+  },
+  {
    "id": "room",
    "bundle": "cards",
    "v": "1.0.1",
@@ -201,6 +225,7 @@
     "quiz",
     "gallery",
     "shelf",
+    "sucai",
     "room"
    ]
   }
