@@ -8,6 +8,7 @@
    "ep": 2,
    "name": "詞庫",
    "desc": "用詞庫密鑰解鎖練習、圖鑑、房間的詞語；也可鎖上詞庫。",
+   "b": "334e4dce7070",
    "file": "kyaroru-vault-v1.0.1.zip",
    "size": 9406
   },
@@ -29,6 +30,7 @@
    },
    "name": "練習",
    "desc": "看詞語寫出意思、對答案、溫習、朗讀。",
+   "b": "b375fe157e2b",
    "file": "kyaroru-practice-v1.0.1.zip",
    "size": 37403
   },
@@ -50,6 +52,7 @@
    },
    "name": "測驗",
    "desc": "選擇題、配對和無盡模式，答錯的詞會優先再出現。",
+   "b": "3c7d416486e1",
    "file": "kyaroru-quiz-v1.0.1.zip",
    "size": 28717
   },
@@ -71,6 +74,7 @@
    },
    "name": "圖鑑",
    "desc": "瀏覽、篩選和搜尋整個詞庫，查看詞卡。",
+   "b": "58e7e4df49ad",
    "file": "kyaroru-gallery-v1.0.1.zip",
    "size": 162816
   },
@@ -93,6 +97,7 @@
    },
    "name": "書架",
    "desc": "讀過的書排在書架上：感想、摘錄的詞語和句子，也可以寫感想、新增摘錄，再交給 Notion。",
+   "b": "d12340ee4f24",
    "file": "kyaroru-shelf-v1.0.1.zip",
    "size": 4343789
   },
@@ -114,6 +119,7 @@
    },
    "name": "房間",
    "desc": "在 3D 場景裏按本意擺放名詞，點物件打開詞卡。",
+   "b": "e6621d9abbf8",
    "file": "kyaroru-room-v1.0.1.zip",
    "size": 86663
   },
@@ -130,6 +136,7 @@
    },
    "name": "寫作",
    "desc": "加密的寫作空間：富文本編輯、橫直書、註腳、匯出圖片。",
+   "b": "53cafb60ff1c",
    "file": "kyaroru-write-v1.0.1.zip",
    "size": 1461164
   },
@@ -140,6 +147,7 @@
    "parent": "write",
    "name": "Markdown 編輯器",
    "desc": "在寫作中改用 Markdown 編輯。",
+   "b": "919113ff2bf5",
    "file": "kyaroru-mdx-v1.0.1.zip",
    "size": 921034
   },
@@ -150,6 +158,7 @@
    "parent": "write",
    "name": "繁簡轉換",
    "desc": "一鍵把文章轉成繁體或簡體。",
+   "b": "530a7c8d9318",
    "file": "kyaroru-opencc-v1.0.1.zip",
    "size": 2257898
   },
@@ -170,6 +179,7 @@
    },
    "name": "大綱",
    "desc": "小說與短篇故事的大綱：人物、場景、事件時序、章節、伏筆、關連圖；與寫作共用密語加密。",
+   "b": "116ac54454fb",
    "file": "kyaroru-outline-v1.0.1.zip",
    "size": 1310863
   }
