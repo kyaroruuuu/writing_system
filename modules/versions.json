@@ -141,10 +141,10 @@
    },
    "name": "房間",
    "desc": "在 3D 場景裏按本意擺放名詞，點物件打開詞卡。",
-   "b": "94173c4fc8e6",
+   "b": "a13464b1c625",
    "gz": true,
    "file": "kyaroru-room-v1.0.1.zip",
-   "size": 409967
+   "size": 414531
   },
   {
    "id": "write",
