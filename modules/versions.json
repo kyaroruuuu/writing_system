@@ -76,10 +76,10 @@
    },
    "name": "圖鑑",
    "desc": "瀏覽、篩選和搜尋整個詞庫，查看詞卡。",
-   "b": "65d2bb48d191",
+   "b": "c65c34e62643",
    "gz": true,
    "file": "kyaroru-gallery-v1.0.1.zip",
-   "size": 46252
+   "size": 46355
   },
   {
    "id": "shelf",
@@ -100,10 +100,10 @@
    },
    "name": "書架",
    "desc": "讀過的書排在書架上：感想、摘錄的詞語和句子，也可以寫感想、新增摘錄，再交給 Notion。",
-   "b": "ff7bae05ba1e",
+   "b": "e4578417e490",
    "gz": true,
    "file": "kyaroru-shelf-v1.0.1.zip",
-   "size": 417354
+   "size": 418247
   },
   {
    "id": "sucai",
@@ -141,10 +141,10 @@
    },
    "name": "房間",
    "desc": "在 3D 場景裏按本意擺放名詞，點物件打開詞卡。",
-   "b": "76512f914e5e",
+   "b": "7eccacfd74fa",
    "gz": true,
    "file": "kyaroru-room-v1.0.1.zip",
-   "size": 184301
+   "size": 409967
   },
   {
    "id": "write",
@@ -159,9 +159,9 @@
    },
    "name": "寫作",
    "desc": "加密的寫作空間：富文本編輯、橫直書、註腳、匯出圖片。",
-   "b": "9b6f8aa02450",
+   "b": "341a86898b79",
    "file": "kyaroru-write-v1.0.1.zip",
-   "size": 1490142
+   "size": 1490453
   },
   {
    "id": "mdx",
