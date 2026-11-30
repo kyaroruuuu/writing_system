@@ -100,21 +100,16 @@
    },
    "name": "書架",
    "desc": "讀過的書排在書架上：感想、摘錄的詞語和句子，也可以寫感想、新增摘錄，再交給 Notion。",
-   "b": "b0b1f852f68b",
+   "b": "fc9ca232a7b9",
    "gz": true,
    "file": "kyaroru-shelf-v1.0.1.zip",
-   "size": 410489
+   "size": 410486
   },
   {
    "id": "sucai",
    "bundle": "cards",
    "v": "1.0.1",
    "ep": 2,
-   "enc": true,
-   "parent": "vault",
-   "requires": [
-    "vault"
-   ],
    "page": {
     "key": "sucai",
     "label": "素材庫",
@@ -123,11 +118,10 @@
     "full": true
    },
    "name": "素材庫",
-   "desc": "收錄中的合集：BDSM世界觀的第一人稱房間，可釘圖；其他合集陸續加入。",
-   "b": "151f3537ecea",
-   "gz": true,
+   "desc": "收錄中的合集：BDSM世界觀的第一人稱房間（公開），其他合集需要詞庫密鑰。",
+   "b": "dcd8081d0809",
    "file": "kyaroru-sucai-v1.0.1.zip",
-   "size": 152800
+   "size": 7074
   },
   {
    "id": "room",
