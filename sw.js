@@ -5,7 +5,7 @@ self.addEventListener('install', e => { self.skipWaiting(); e.waitUntil(caches.o
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
   const r = e.request, u = new URL(r.url);
-  if (r.method !== 'GET' || u.origin !== location.origin) return;
+  if (r.method !== 'GET' || u.origin !== location.origin || u.searchParams.has('bc')) return; /* ?bc＝查有沒有新版，直接走網絡，不經快取 */
   const home = u.pathname.endsWith('/') || u.pathname.endsWith('/index.html');
   /* 每次都向網站確認有沒有新版（瀏覽器快取可能留着舊檔十分鐘） */
   e.respondWith(fetch(r.url, { cache: 'no-cache', credentials: 'same-origin' }).then(res => { if (res.ok && res.type === 'basic') { const c = res.clone(); caches.open(CACHE).then(ca => ca.put(home ? './' : r, c)); } return res; })
