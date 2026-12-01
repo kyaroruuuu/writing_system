@@ -8,9 +8,9 @@
    "ep": 2,
    "name": "詞庫",
    "desc": "用詞庫密鑰解鎖練習、圖鑑、房間的詞語；也可鎖上詞庫。",
-   "b": "334e4dce7070",
+   "b": "10baa704a024",
    "file": "kyaroru-vault-v1.0.1.zip",
-   "size": 9406
+   "size": 6573
   },
   {
    "id": "practice",
@@ -30,10 +30,10 @@
    },
    "name": "練習",
    "desc": "看詞語寫出意思、對答案、溫習、朗讀。",
-   "b": "b375fe157e2b",
+   "b": "888891d85cd0",
    "gz": true,
    "file": "kyaroru-practice-v1.0.1.zip",
-   "size": 12296
+   "size": 12358
   },
   {
    "id": "quiz",
@@ -53,7 +53,7 @@
    },
    "name": "測驗",
    "desc": "選擇題、配對和無盡模式，答錯的詞會優先再出現。",
-   "b": "3c7d416486e1",
+   "b": "3ccb0779e53f",
    "gz": true,
    "file": "kyaroru-quiz-v1.0.1.zip",
    "size": 9212
@@ -76,10 +76,10 @@
    },
    "name": "圖鑑",
    "desc": "瀏覽、篩選和搜尋整個詞庫，查看詞卡。",
-   "b": "cf14058b16fa",
+   "b": "16a4953db27b",
    "gz": true,
    "file": "kyaroru-gallery-v1.0.1.zip",
-   "size": 46320
+   "size": 45327
   },
   {
    "id": "shelf",
@@ -100,10 +100,10 @@
    },
    "name": "書架",
    "desc": "讀過的書排在書架上：感想、摘錄的詞語和句子，也可以寫感想、新增摘錄，再交給 Notion。",
-   "b": "24bc10ed8698",
+   "b": "5a7677f9bb4f",
    "gz": true,
    "file": "kyaroru-shelf-v1.0.1.zip",
-   "size": 419865
+   "size": 394879
   },
   {
    "id": "sucai",
@@ -119,7 +119,7 @@
    },
    "name": "素材庫",
    "desc": "收錄中的合集：BDSM世界觀的第一人稱房間（公開），其他合集需要詞庫密鑰。",
-   "b": "1963e5f7d908",
+   "b": "6d1fb9d1835e",
    "file": "kyaroru-sucai-v1.0.1.zip",
    "size": 7336
   },
@@ -141,10 +141,10 @@
    },
    "name": "房間",
    "desc": "在 3D 場景裏按本意擺放名詞，點物件打開詞卡。",
-   "b": "e10c030e9c2a",
+   "b": "59e706aa79a2",
    "gz": true,
    "file": "kyaroru-room-v1.0.1.zip",
-   "size": 437826
+   "size": 440649
   },
   {
    "id": "write",
@@ -159,9 +159,9 @@
    },
    "name": "寫作",
    "desc": "加密的寫作空間：富文本編輯、橫直書、註腳、匯出圖片。",
-   "b": "0cb9745a9d90",
+   "b": "8ebcf8f154d5",
    "file": "kyaroru-write-v1.0.1.zip",
-   "size": 1490323
+   "size": 1486876
   },
   {
    "id": "mdx",
@@ -202,9 +202,9 @@
    },
    "name": "大綱",
    "desc": "小說與短篇故事的大綱：人物、場景、事件時序、章節、伏筆、關連圖；與寫作共用密語加密。",
-   "b": "116ac54454fb",
+   "b": "c119f473a776",
    "file": "kyaroru-outline-v1.0.1.zip",
-   "size": 1310863
+   "size": 1259331
   }
  ],
  "bundles": [
