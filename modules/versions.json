@@ -100,10 +100,10 @@
    },
    "name": "書架",
    "desc": "讀過的書排在書架上：感想、摘錄的詞語和句子，也可以寫感想、新增摘錄，再交給 Notion。",
-   "b": "5a7677f9bb4f",
+   "b": "b97a19dc2158",
    "gz": true,
    "file": "kyaroru-shelf-v1.0.1.zip",
-   "size": 394879
+   "size": 396026
   },
   {
    "id": "sucai",
