@@ -100,10 +100,10 @@
    },
    "name": "書架",
    "desc": "讀過的書排在書架上：感想、摘錄的詞語和句子，也可以寫感想、新增摘錄，再交給 Notion。",
-   "b": "d016e26f5b6f",
+   "b": "d7d85ff4e7ff",
    "gz": true,
    "file": "kyaroru-shelf-v1.0.1.zip",
-   "size": 412951
+   "size": 412944
   },
   {
    "id": "sucai",
@@ -159,9 +159,9 @@
    },
    "name": "寫作",
    "desc": "加密的寫作空間：富文本編輯、橫直書、註腳、匯出圖片。",
-   "b": "8ebcf8f154d5",
+   "b": "b58f15c81a92",
    "file": "kyaroru-write-v1.0.1.zip",
-   "size": 1486876
+   "size": 1486864
   },
   {
    "id": "mdx",

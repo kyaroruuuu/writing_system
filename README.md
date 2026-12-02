@@ -4,7 +4,7 @@
 
 中文詞語練習與寫作網站：練習詞語、翻查詞卡，再用學到的詞語寫作、排版、匯出成圖片。
 
-網址：<https://writing.kyaroru-writing-system.workers.dev/>
+網址：<https://writing.kyaroruuuu.workers.dev/>
 
 不用安裝、不用登入，用瀏覽器打開就可以；手機和電腦都適用。
 
@@ -26,7 +26,7 @@
 網站本身只有外框和版面，功能都是模組。第一次打開時會自動安裝全部官方模組。
 
 - 按側欄底部的「模組」（手機在下方「更多」）可以卸下、停用或重新安裝。卸下不會刪除文章或練習紀錄。
-- 模組 `.zip` 也可以在下載頁取得：<https://writing.kyaroru-writing-system.workers.dev/dl/>，在「模組」頁選擇或拖放安裝。
+- 模組 `.zip` 也可以在下載頁取得：<https://writing.kyaroruuuu.workers.dev/dl/>，在「模組」頁選擇或拖放安裝。
 - 卡羅的官方模組都有簽署，被改動過的不會安裝；其他人做的模組，安裝前會先請你確認。
 - 安裝過的模組存在你的瀏覽器裏，沒有網絡也能打開網站使用。
 - 想自己做模組，可以看下載頁的「製作模組」說明和範例。
@@ -78,7 +78,7 @@
 
 ## 離線版
 
-在下載頁下載 `writing-system-offline.zip`：<https://writing.kyaroru-writing-system.workers.dev/dl/>
+在下載頁下載 `writing-system-offline.zip`：<https://writing.kyaroruuuu.workers.dev/dl/>
 
 - 離線版不含任何詞庫、圖片或卡羅的資料，只保留介面、格式和排版功能。
 - 解壓後用瀏覽器打開 `index.html` 即可，不用上網。
