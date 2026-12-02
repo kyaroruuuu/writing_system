@@ -30,10 +30,10 @@
    },
    "name": "練習",
    "desc": "看詞語寫出意思、對答案、溫習、朗讀。",
-   "b": "1a5eb988b35f",
+   "b": "7ba43bbe3d2b",
    "gz": true,
    "file": "kyaroru-practice-v1.0.1.zip",
-   "size": 12317
+   "size": 10550
   },
   {
    "id": "quiz",
@@ -76,10 +76,10 @@
    },
    "name": "圖鑑",
    "desc": "瀏覽、篩選和搜尋整個詞庫，查看詞卡。",
-   "b": "e55d9e3e73a8",
+   "b": "fe515c8ee388",
    "gz": true,
    "file": "kyaroru-gallery-v1.0.1.zip",
-   "size": 46009
+   "size": 44321
   },
   {
    "id": "shelf",
