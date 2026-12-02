@@ -30,10 +30,10 @@
    },
    "name": "練習",
    "desc": "看詞語寫出意思、對答案、溫習、朗讀。",
-   "b": "7ba43bbe3d2b",
+   "b": "8ce20b553fff",
    "gz": true,
    "file": "kyaroru-practice-v1.0.1.zip",
-   "size": 10550
+   "size": 10516
   },
   {
    "id": "quiz",
@@ -76,10 +76,10 @@
    },
    "name": "圖鑑",
    "desc": "瀏覽、篩選和搜尋整個詞庫，查看詞卡。",
-   "b": "fe515c8ee388",
+   "b": "db40a3e05af7",
    "gz": true,
    "file": "kyaroru-gallery-v1.0.1.zip",
-   "size": 44321
+   "size": 44395
   },
   {
    "id": "shelf",
@@ -100,10 +100,10 @@
    },
    "name": "書架",
    "desc": "讀過的書排在書架上：感想、摘錄的詞語和句子，也可以寫感想、新增摘錄，再交給 Notion。",
-   "b": "fac37b610777",
+   "b": "a56bca75dfd6",
    "gz": true,
    "file": "kyaroru-shelf-v1.0.1.zip",
-   "size": 412943
+   "size": 413024
   },
   {
    "id": "sucai",
@@ -119,9 +119,9 @@
    },
    "name": "素材庫",
    "desc": "收錄中的合集：BDSM世界觀的第一人稱房間（公開），其他合集需要詞庫密鑰。",
-   "b": "6d1fb9d1835e",
+   "b": "640008185d5f",
    "file": "kyaroru-sucai-v1.0.1.zip",
-   "size": 7336
+   "size": 6600
   },
   {
    "id": "room",
@@ -159,9 +159,9 @@
    },
    "name": "寫作",
    "desc": "加密的寫作空間：富文本編輯、橫直書、註腳、匯出圖片。",
-   "b": "b58f15c81a92",
+   "b": "5b0bd1c1f9a9",
    "file": "kyaroru-write-v1.0.1.zip",
-   "size": 1486864
+   "size": 1487180
   },
   {
    "id": "mdx",
@@ -202,9 +202,9 @@
    },
    "name": "大綱",
    "desc": "小說與短篇故事的大綱：人物、場景、事件時序、章節、伏筆、關連圖；與寫作共用密語加密。",
-   "b": "116ac54454fb",
+   "b": "11bed78244a1",
    "file": "kyaroru-outline-v1.0.1.zip",
-   "size": 1310863
+   "size": 1310743
   }
  ],
  "bundles": [
