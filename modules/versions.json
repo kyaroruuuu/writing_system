@@ -100,10 +100,10 @@
    },
    "name": "書架",
    "desc": "讀過的書排在書架上：感想、摘錄的詞語和句子，也可以寫感想、新增摘錄，再交給 Notion。",
-   "b": "7f0cb6c50bca",
+   "b": "762dece7fdb4",
    "gz": true,
    "file": "kyaroru-shelf-v1.0.1.zip",
-   "size": 413658
+   "size": 413780
   },
   {
    "id": "sucai",
@@ -202,9 +202,9 @@
    },
    "name": "大綱",
    "desc": "小說與短篇故事的大綱：人物、場景、事件時序、章節、伏筆、關連圖；與寫作共用密語加密。",
-   "b": "5fdb5dccda7f",
+   "b": "55d7104206f7",
    "file": "kyaroru-outline-v1.0.1.zip",
-   "size": 1312522
+   "size": 1313450
   }
  ],
  "bundles": [
