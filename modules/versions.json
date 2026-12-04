@@ -30,10 +30,10 @@
    },
    "name": "練習",
    "desc": "看詞語寫出意思、對答案、溫習、朗讀。",
-   "b": "63808cfdc6b2",
+   "b": "dfaf5d400e11",
    "gz": true,
    "file": "kyaroru-practice-v1.0.1.zip",
-   "size": 10529
+   "size": 10573
   },
   {
    "id": "quiz",
@@ -53,10 +53,10 @@
    },
    "name": "測驗",
    "desc": "選擇題、配對和無盡模式，答錯的詞會優先再出現。",
-   "b": "7fc5c065fd97",
+   "b": "f2b4eb33f8db",
    "gz": true,
    "file": "kyaroru-quiz-v1.0.1.zip",
-   "size": 9224
+   "size": 9417
   },
   {
    "id": "gallery",
@@ -76,10 +76,10 @@
    },
    "name": "圖鑑",
    "desc": "瀏覽、篩選和搜尋整個詞庫，查看詞卡。",
-   "b": "a77c7ba51bd5",
+   "b": "260f02017815",
    "gz": true,
    "file": "kyaroru-gallery-v1.0.1.zip",
-   "size": 44676
+   "size": 44441
   },
   {
    "id": "shelf",
@@ -100,10 +100,10 @@
    },
    "name": "書架",
    "desc": "讀過的書排在書架上：感想、摘錄的詞語和句子，也可以寫感想、新增摘錄，再交給 Notion。",
-   "b": "ba4ba1757e1d",
+   "b": "6f8c6df76e43",
    "gz": true,
    "file": "kyaroru-shelf-v1.0.1.zip",
-   "size": 413952
+   "size": 405751
   },
   {
    "id": "sucai",
@@ -159,9 +159,9 @@
    },
    "name": "寫作",
    "desc": "加密的寫作空間：富文本編輯、橫直書、註腳、匯出圖片。",
-   "b": "0f6d30b61ce1",
+   "b": "574c503e6a10",
    "file": "kyaroru-write-v1.0.1.zip",
-   "size": 1492864
+   "size": 1494748
   },
   {
    "id": "mdx",
@@ -202,9 +202,9 @@
    },
    "name": "大綱",
    "desc": "小說與短篇故事的大綱：人物、場景、事件時序、章節、伏筆、關連圖；與寫作共用密語加密。",
-   "b": "e0d0c306ffcd",
+   "b": "57fee634b03d",
    "file": "kyaroru-outline-v1.0.1.zip",
-   "size": 1317277
+   "size": 1324783
   }
  ],
  "bundles": [
