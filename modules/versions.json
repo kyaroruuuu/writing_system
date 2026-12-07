@@ -76,10 +76,10 @@
    },
    "name": "圖鑑",
    "desc": "瀏覽、篩選和搜尋整個詞庫，查看詞卡。",
-   "b": "ca34eb62d4ed",
+   "b": "760082ca69ee",
    "gz": true,
    "file": "kyaroru-gallery-v1.0.1.zip",
-   "size": 44969
+   "size": 44971
   },
   {
    "id": "shelf",
@@ -100,10 +100,10 @@
    },
    "name": "書架",
    "desc": "讀過的書排在書架上：感想、摘錄的詞語和句子，也可以寫感想、新增摘錄，再交給 Notion。",
-   "b": "9a060f85bdd3",
+   "b": "7cbfa23772bb",
    "gz": true,
    "file": "kyaroru-shelf-v1.0.1.zip",
-   "size": 407968
+   "size": 407969
   },
   {
    "id": "sucai",
@@ -119,9 +119,9 @@
    },
    "name": "素材庫",
    "desc": "收錄中的合集：BDSM世界觀的第一人稱房間（公開），其他合集需要詞庫密鑰。",
-   "b": "d93c6cc7fbf2",
+   "b": "5b75853f5a0a",
    "file": "kyaroru-sucai-v1.0.1.zip",
-   "size": 390882
+   "size": 407893
   },
   {
    "id": "room",
@@ -159,9 +159,9 @@
    },
    "name": "寫作",
    "desc": "加密的寫作空間：富文本編輯、橫直書、註腳、匯出圖片。",
-   "b": "eaced473a29e",
+   "b": "274b917844da",
    "file": "kyaroru-write-v1.0.1.zip",
-   "size": 1496115
+   "size": 1496119
   },
   {
    "id": "mdx",
