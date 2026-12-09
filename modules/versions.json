@@ -100,10 +100,10 @@
    },
    "name": "書架",
    "desc": "讀過的書排在書架上：感想、摘錄的詞語和句子，也可以寫感想、新增摘錄，再交給 Notion。",
-   "b": "d7e663bfadd9",
+   "b": "75ff15c9cbce",
    "gz": true,
    "file": "kyaroru-shelf-v1.0.3.zip",
-   "size": 409644
+   "size": 409874
   },
   {
    "id": "sucai",
@@ -119,9 +119,9 @@
    },
    "name": "素材庫",
    "desc": "收錄中的合集：BDSM世界觀的第一人稱房間（公開），其他合集需要詞庫密鑰。",
-   "b": "d570799b91f9",
+   "b": "9022761cfa2e",
    "file": "kyaroru-sucai-v1.1.0.zip",
-   "size": 366682
+   "size": 367535
   },
   {
    "id": "room",
