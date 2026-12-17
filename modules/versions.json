@@ -106,6 +106,30 @@
    "size": 422622
   },
   {
+   "id": "english",
+   "v": "1.0.1",
+   "ep": 2,
+   "enc": true,
+   "parent": "vault",
+   "requires": [
+    "vault"
+   ],
+   "page": {
+    "key": "english",
+    "label": "英語",
+    "icon": "english",
+    "order": 2.6,
+    "full": true,
+    "owner": true
+   },
+   "name": "英語",
+   "desc": "卡羅自用的英語學習區：素材、收集說法、真人讀音、文法挖空。",
+   "b": "d94b78e27c01",
+   "gz": true,
+   "file": "kyaroru-english-v1.0.1.zip",
+   "size": 566993
+  },
+  {
    "id": "sucai",
    "bundle": "cards",
    "v": "1.1.0",
