@@ -1,5 +1,5 @@
 {
- "v": "1.2.0",
+ "v": "1.3.0",
  "modules": [
   {
    "id": "vault",
@@ -7,61 +7,15 @@
    "v": "1.0.2",
    "ep": 2,
    "name": "詞庫",
-   "desc": "用詞庫密鑰解鎖練習、圖鑑、房間的詞語；也可鎖上詞庫。",
-   "b": "ef8b02e7847a",
+   "desc": "用詞庫密鑰解鎖圖鑑、房間的詞語；也可鎖上詞庫。",
+   "b": "927660a805ad",
    "file": "kyaroru-vault-v1.0.2.zip",
-   "size": 6701
-  },
-  {
-   "id": "practice",
-   "bundle": "cards",
-   "v": "1.0.2",
-   "ep": 2,
-   "enc": true,
-   "parent": "vault",
-   "requires": [
-    "vault"
-   ],
-   "page": {
-    "key": "practice",
-    "label": "練習",
-    "icon": "practice",
-    "order": 1
-   },
-   "name": "練習",
-   "desc": "看詞語寫出意思、對答案、溫習、朗讀。",
-   "b": "69c9d56c100e",
-   "gz": true,
-   "file": "kyaroru-practice-v1.0.2.zip",
-   "size": 10700
-  },
-  {
-   "id": "quiz",
-   "bundle": "cards",
-   "v": "1.0.2",
-   "ep": 2,
-   "enc": true,
-   "parent": "vault",
-   "requires": [
-    "vault"
-   ],
-   "page": {
-    "key": "quiz",
-    "label": "測驗",
-    "icon": "quiz",
-    "order": 1.5
-   },
-   "name": "測驗",
-   "desc": "選擇題、配對和無盡模式，答錯的詞會優先再出現。",
-   "b": "f2b4eb33f8db",
-   "gz": true,
-   "file": "kyaroru-quiz-v1.0.2.zip",
-   "size": 9417
+   "size": 6665
   },
   {
    "id": "gallery",
    "bundle": "cards",
-   "v": "1.0.3",
+   "v": "1.0.4",
    "ep": 2,
    "enc": true,
    "parent": "vault",
@@ -76,10 +30,10 @@
    },
    "name": "圖鑑",
    "desc": "瀏覽、篩選和搜尋整個詞庫，查看詞卡。",
-   "b": "0a2a242996d6",
+   "b": "b345abe0d6ca",
    "gz": true,
-   "file": "kyaroru-gallery-v1.0.3.zip",
-   "size": 57240
+   "file": "kyaroru-gallery-v1.0.4.zip",
+   "size": 57173
   },
   {
    "id": "shelf",
@@ -100,10 +54,10 @@
    },
    "name": "書架",
    "desc": "讀過的書排在書架上：感想、摘錄的詞語和句子，也可以寫感想、新增摘錄，再交給 Notion。",
-   "b": "8d67e62ac89a",
+   "b": "4055a6dc40f1",
    "gz": true,
    "file": "kyaroru-shelf-v1.0.3.zip",
-   "size": 425723
+   "size": 426043
   },
   {
    "id": "english",
@@ -235,12 +189,10 @@
   {
    "id": "cards",
    "name": "詞卡",
-   "desc": "詞庫、練習、測驗、圖鑑、房間、書架；可逐個啟用。",
-   "file": "kyaroru-cards-bundle-v1.2.0.zip",
+   "desc": "詞庫、圖鑑、房間、書架；可逐個啟用。",
+   "file": "kyaroru-cards-bundle-v1.3.0.zip",
    "modules": [
     "vault",
-    "practice",
-    "quiz",
     "gallery",
     "shelf",
     "sucai",
