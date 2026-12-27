@@ -30,10 +30,10 @@
    },
    "name": "圖鑑",
    "desc": "瀏覽、篩選和搜尋整個詞庫，查看詞卡。",
-   "b": "94203a1b9f5a",
+   "b": "20d738ac3957",
    "gz": true,
    "file": "kyaroru-gallery-v1.0.4.zip",
-   "size": 87736
+   "size": 87756
   },
   {
    "id": "shelf",
@@ -97,9 +97,9 @@
    },
    "name": "素材庫",
    "desc": "收錄中的合集：BDSM世界觀的第一人稱房間（公開），其他合集需要詞庫密鑰。",
-   "b": "09ae552feef4",
+   "b": "7332533c7b63",
    "file": "kyaroru-sucai-v1.1.0.zip",
-   "size": 376135
+   "size": 514111
   },
   {
    "id": "room",
