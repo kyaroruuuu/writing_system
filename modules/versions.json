@@ -30,10 +30,10 @@
    },
    "name": "圖鑑",
    "desc": "瀏覽、篩選和搜尋整個詞庫，查看詞卡。",
-   "b": "b6e89a81c717",
+   "b": "6f6c98cb584b",
    "gz": true,
    "file": "kyaroru-gallery-v1.0.4.zip",
-   "size": 88344
+   "size": 88939
   },
   {
    "id": "shelf",
@@ -54,10 +54,10 @@
    },
    "name": "書架",
    "desc": "讀過的書排在書架上：感想、摘錄的詞語和句子，也可以寫感想、新增摘錄，再交給 Notion。",
-   "b": "199b4a537f30",
+   "b": "42d37b1b6585",
    "gz": true,
    "file": "kyaroru-shelf-v1.0.3.zip",
-   "size": 382121
+   "size": 382745
   },
   {
    "id": "english",
@@ -137,9 +137,9 @@
    },
    "name": "寫作",
    "desc": "加密的寫作空間：富文本編輯、橫直書、註腳、匯出圖片。",
-   "b": "3ce6a154d4a2",
+   "b": "812956f74521",
    "file": "kyaroru-write-v1.0.2.zip",
-   "size": 1496834
+   "size": 1498376
   },
   {
    "id": "mdx",
