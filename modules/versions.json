@@ -30,10 +30,10 @@
    },
    "name": "圖鑑",
    "desc": "瀏覽、篩選和搜尋整個詞庫，查看詞卡。",
-   "b": "a9d413bbffa4",
+   "b": "9f12e2571b55",
    "gz": true,
    "file": "kyaroru-gallery-v1.0.4.zip",
-   "size": 89064
+   "size": 89086
   },
   {
    "id": "shelf",
@@ -54,10 +54,10 @@
    },
    "name": "書架",
    "desc": "讀過的書排在書架上：感想、摘錄的詞語和句子，也可以寫感想、新增摘錄，再交給 Notion。",
-   "b": "1013b9edd24b",
+   "b": "77f2fbdef8b1",
    "gz": true,
    "file": "kyaroru-shelf-v1.0.3.zip",
-   "size": 383458
+   "size": 383473
   },
   {
    "id": "english",
@@ -97,9 +97,9 @@
    },
    "name": "素材庫",
    "desc": "收錄中的合集：BDSM世界觀的第一人稱房間（公開），其他合集需要詞庫密鑰。",
-   "b": "9018029ee02e",
+   "b": "daaf61922796",
    "file": "kyaroru-sucai-v1.1.0.zip",
-   "size": 516947
+   "size": 516996
   },
   {
    "id": "room",
